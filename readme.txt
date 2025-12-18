@@ -1,29 +1,58 @@
-Assignment 1 — Wine Quality classification
-Files included:
-- assignment1_wine.ipynb
-- README.txt
-- requirements.txt
+# Assignment 1 — Wine Quality Classification
 
-How to run:
-1. Place the 'wine+quality' folder (containing 'winequality-red.csv' and/or 'winequality-white.csv')
-    in the same working directory as the notebook, or adjust folder_path variable in the notebook to the dataset location.
+This repository contains the solution for Assignment 1, which focuses on
+classifying wine quality using machine learning models.
 
-2. Create a Python environment, or install for your interpreter.
-    Example: how to create VENV using conda:
-   conda create -n wine_env python=3.11.9 -y
-   conda activate wine_env
+---
 
-3. Install required packages:
-   pip install -r requirements.txt
-   # OR (packages) from requirements.txt
-   pip install package1 package2 etc.
+## Files Included
 
-4. Run the notebook:
-   jupyter notebook assignment1_wine.ipynb
+- `assignment1_wine.ipynb` – Main Jupyter Notebook containing data analysis, models, and evaluation
+- `requirements.txt` – Required Python packages
+- `README.md` – Instructions for running the project
 
-Notes:
-- The notebook uses RandomState = 42 for reproducibility where applicable.
-- The first cell loads the dataset; run it before evaluating the models. Datacheck and analysis is independent.
-- Neural network cross-validation takes some time because it trains multiple models
-    (approx. 1–3 minutes depending on hardware).
-- The main metric used for model selection: weighted F1-score, but I sometimes compare with accuracy.
+---
+
+## Dataset
+
+The dataset used in this assignment is the **Wine Quality Dataset** from the
+UCI Machine Learning Repository:
+
+https://archive.ics.uci.edu/dataset/186/wine+quality
+
+It contains physicochemical measurements of red and white wine samples,
+along with quality ratings.
+
+---
+
+## How to Run
+
+### 1. Dataset setup
+
+Download the dataset from the link above and place the `wine+quality` folder
+(containing `winequality-red.csv` and/or `winequality-white.csv`) in the same
+directory as the notebook.
+
+Alternatively, update the `folder_path` variable in the notebook to point to
+the dataset location.
+
+---
+
+### 2. Create a Python environment (optional but recommended)
+
+Example using Conda:
+
+```bash
+conda create -n wine_env python=3.11.9 -y
+conda activate wine_env
+```
+## Install dependencies
+```bash
+pip install -r requirements.txt
+```
+## Run the notebook
+```bash
+jupyter notebook assignment1_wine.ipynb
+```
+
+
